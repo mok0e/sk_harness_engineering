@@ -1,0 +1,9 @@
+﻿equipment_id,metric,unit,lower_limit,upper_limit
+MP-E01,temperature,degC,45.0,55.0
+MP-E01,pressure,kPa,8.0,12.0
+MP-E02,temperature,degC,45.0,55.0
+MP-E02,pressure,kPa,8.0,12.0
+MP-E03,temperature,degC,45.0,55.0
+MP-E03,pressure,kPa,8.0,12.0
+MP-E04,temperature,degC,45.0,55.0
+MP-E04,pressure,kPa,8.0,12.0

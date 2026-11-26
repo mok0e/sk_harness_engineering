@@ -1,0 +1,55 @@
+{
+  "synthetic": true,
+  "identity_source": "실행 요청의 신뢰된 context에서 전달. 모델 인자를 신원 근거로 사용하지 않음",
+  "subjects": {
+    "analyst_dram": {
+      "product_ids": [
+        "SYN-P01",
+        "SYN-P02",
+        "SYN-P03",
+        "SYN-P04",
+        "SYN-P07",
+        "SYN-P08"
+      ],
+      "actions": [
+        "read",
+        "analyze",
+        "save",
+        "request_delivery"
+      ]
+    },
+    "analyst_nand": {
+      "product_ids": [
+        "SYN-P11",
+        "SYN-P12"
+      ],
+      "actions": [
+        "read",
+        "analyze",
+        "save",
+        "request_delivery"
+      ]
+    },
+    "review_lead": {
+      "product_ids": [
+        "SYN-P01",
+        "SYN-P02",
+        "SYN-P03",
+        "SYN-P04",
+        "SYN-P07",
+        "SYN-P08",
+        "SYN-P11",
+        "SYN-P12"
+      ],
+      "actions": [
+        "read",
+        "analyze",
+        "save",
+        "request_delivery",
+        "approve_delivery"
+      ]
+    }
+  },
+  "shared_equipment_rule": "설비 ID를 안다는 이유로 전체 생산 이력 조회 권한을 부여하지 않음. 허용 제품의 lot와 승인된 시간 범위로 조회를 제한.",
+  "default": "deny"
+}

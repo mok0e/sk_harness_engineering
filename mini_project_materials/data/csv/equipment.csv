@@ -1,0 +1,5 @@
+﻿equipment_id,process_step,description
+MP-E01,ETCH,합성 식각 설비 A
+MP-E02,ETCH,합성 식각 설비 B
+MP-E03,DEP,합성 증착 설비
+MP-E04,CLEAN,합성 세정 설비

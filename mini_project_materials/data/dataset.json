@@ -1,0 +1,28 @@
+{
+  "dataset_id": "MP-PROCESS-01",
+  "version": "1.0",
+  "synthetic": true,
+  "timezone": "Asia/Seoul",
+  "snapshot_at": "2026-11-10T17:00:00+09:00",
+  "capture_dates": [
+    "2026-11-08",
+    "2026-11-09",
+    "2026-11-10"
+  ],
+  "capture_start": "08:00",
+  "capture_end_exclusive": "17:00",
+  "interval_minutes": 10,
+  "metrics": [
+    "temperature",
+    "pressure"
+  ],
+  "expected_measurements": 1296,
+  "initial_measurements": 1292,
+  "followup_measurements": 4,
+  "process_steps": [
+    "ETCH",
+    "DEP",
+    "CLEAN"
+  ],
+  "inspection": "단일 검사, 재검사 없음"
+}

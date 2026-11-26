@@ -1,0 +1,30 @@
+{
+  "case_id": "encoding-error-20261115-132926-770995",
+  "query": "프로젝트 A/B의 진행 보고서와 업무 기록에서 일정 정보를 확인해줘.\n\n# 대상 자료\n - 프로젝트 A: A-01.md, A-02.md\n - 프로젝트 B: B-01.md, B-02.md\n\n# 확인 항목\n - 사용자 검토 완료일\n - 시범 운영 시작일\n - 정식 운영 전환일\n\n계획과 변경 이력, 현재 확인되는 상태를 자료별로 비교하고 출처를 표시해줘.\n확인되지 않은 항목은 이유와 함께 정리해줘.",
+  "review_prompt": "너는 프로젝트의 일정 자료를 비교하고 판단하는 담당이야.\n지정된 자료에서 요청한 일정 정보를 확인하고, 자료 간 일치 여부와 근거를 정리해줘.",
+  "thread_id": "encoding-error-20261115-132926-770995",
+  "checkpoint_id": "1f1e0ad2-f5c2-6edb-8012-95dc2b8554f5",
+  "trace_id": "01a1dd77-a825-7621-8082-c2f273849065",
+  "next": [
+    "tools",
+    "tools",
+    "tools",
+    "tools"
+  ],
+  "model": "gpt-6-luna",
+  "reasoning_effort": "low",
+  "documents": "documents",
+  "agent_workspace": "agent_workspace",
+  "checkpoint_file": "failed_checkpoint.sqlite",
+  "trace_file": "failed_trace.jsonl",
+  "packages": {
+    "deepagents": "0.7.28",
+    "langchain": "1.4.6",
+    "langchain-core": "1.6.12",
+    "langchain-openai": "1.7.2",
+    "langgraph": "1.2.16",
+    "langgraph-prebuilt": "1.1.1",
+    "langgraph-checkpoint": "4.3.0",
+    "langgraph-checkpoint-sqlite": "3.1.2"
+  }
+}

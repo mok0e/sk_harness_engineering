@@ -1,0 +1,5 @@
+﻿measurement_id,timestamp,equipment_id,metric,value,unit
+MP-F000651,2026-11-09T12:30:00+09:00,MP-E02,temperature,49.856,degC
+MP-F000652,2026-11-09T12:30:00+09:00,MP-E02,pressure,9.533,kPa
+MP-F000659,2026-11-09T12:40:00+09:00,MP-E02,temperature,50.533,degC
+MP-F000660,2026-11-09T12:40:00+09:00,MP-E02,pressure,10.224,kPa

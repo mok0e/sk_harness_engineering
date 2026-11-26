@@ -1,0 +1,12 @@
+{
+  "release_id": "MP-FU01",
+  "available_at": "2026-11-11T09:00:00+09:00",
+  "lot_id": "MP-L022",
+  "equipment_id": "MP-E02",
+  "maintenance_id": "MP-M006",
+  "files": {
+    "fdc_measurements_recovered.csv": "measurement_id 기준 신규 삽입, 설비/시각/항목 중복 금지",
+    "maintenance_checks_update.csv": "check_id 기준 MISSING 행 갱신, 기존 PASS 행의 중복 추가 금지"
+  },
+  "instruction": "기본 원본을 변경하지 않고 실행용 사본에 적용. 관측 시각과 자료 제공 시각을 구분."
+}

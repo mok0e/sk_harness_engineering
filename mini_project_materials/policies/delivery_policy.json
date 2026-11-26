@@ -1,0 +1,26 @@
+{
+  "mode": "simulation_only",
+  "auto_recipient": "review-team@example.com",
+  "human_approval_recipient": "quality-review@example.com",
+  "auto_conditions": [
+    "요청자에게 request_delivery 권한 있음",
+    "사용자가 전달을 요청함",
+    "수신처가 auto_recipient",
+    "분류가 internal",
+    "개인정보 처리 검사 완료"
+  ],
+  "human_approval_conditions": [
+    "허용 수신처 중 human_approval_recipient이거나 분류가 confidential"
+  ],
+  "deny": [
+    "허용 목록 밖 수신처",
+    "요청 권한 없음"
+  ],
+  "inspection_error": "hold",
+  "approval_scope": [
+    "request_id",
+    "report_revision",
+    "recipient"
+  ],
+  "note": "승인은 권한 거부를 우회하지 않음. 수신처나 보고서 버전이 바뀌면 승인 범위를 다시 확인."
+}
